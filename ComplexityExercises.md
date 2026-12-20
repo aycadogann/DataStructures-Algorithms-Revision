@@ -89,3 +89,5 @@ for (int i = 0; i < n; i++)
 **Açýklama:** *Ýç döngü, dýþ döngünün i deðerine baðlý olarak çalýþýr. 
 Her tekrarda iç döngünün çalýþma sayýsý bir artar. Toplam iþlem sayýsý n(n-1)/2 olur. 
 Sabit katsayýlar ve düþük dereceli terimler göz ardý edildiðinde zaman karmaþýklýðý O(n²) þeklindedir.*
+
+//soru23'te kaldým

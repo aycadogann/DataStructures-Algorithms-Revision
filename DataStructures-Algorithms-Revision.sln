@@ -10,9 +10,29 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "01-AlgorithmAnalysis", "01-
 		TrueFalse.md = TrueFalse.md
 	EndProjectSection
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "02-Arrays-Collections", "02-Arrays-Collections", "{38DA079F-4FC7-4AE8-8FA5-6D3F9436175B}"
+	ProjectSection(SolutionItems) = preProject
+		ArrayExercises.md = ArrayExercises.md
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ArraysCollections", "ArraysCollections\ArraysCollections.csproj", "{AB9BABF8-254A-4522-A3DA-7E2D2CAE44E1}"
+EndProject
 Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AB9BABF8-254A-4522-A3DA-7E2D2CAE44E1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AB9BABF8-254A-4522-A3DA-7E2D2CAE44E1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AB9BABF8-254A-4522-A3DA-7E2D2CAE44E1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AB9BABF8-254A-4522-A3DA-7E2D2CAE44E1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{AB9BABF8-254A-4522-A3DA-7E2D2CAE44E1} = {38DA079F-4FC7-4AE8-8FA5-6D3F9436175B}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {DF349AB3-8C70-40D1-9197-EA87CC41663A}

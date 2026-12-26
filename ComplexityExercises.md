@@ -90,4 +90,49 @@ for (int i = 0; i < n; i++)
 Her tekrarda iç döngünün çalýþma sayýsý bir artar. Toplam iþlem sayýsý n(n-1)/2 olur. 
 Sabit katsayýlar ve düþük dereceli terimler göz ardý edildiðinde zaman karmaþýklýðý O(n²) þeklindedir.*
 
-//soru23'te kaldým
+**Soru 7:**
+int[] numbers = new int[n];   
+
+for (int i = 0; i < n; i++)    
+{
+    numbers[i] = i * 2;    
+}
+
+**Zaman Karmaþýklýðý:** 
+**Benim cevabým:**    *O(n²)*   
+**Doðru cevap:**    *O(n)*
+**Ek alan karmaþýklýðý:** *O(n)* 
+
+**Soru 8:**
+int total = 0;
+
+for (int i = 0; i < numbers.Length; i++)
+{
+    total += numbers[i];
+}
+
+Console.WriteLine(total);
+
+**Zaman Karmaþýklýðý:** 
+**Benim cevabým:**    *O(n)*   
+**Doðru cevap:**    *O(n)*
+**Mevcut dizi hariç ek alan karmaþýklýðý:** *O(1)* 
+
+**Soru 9:**
+for (int i = 0; i < n; i++)
+{
+    Console.WriteLine(i);
+}
+
+for (int i = 0; i < n; i++)
+{
+    for (int j = 0; j < n; j++)
+    {
+        Console.WriteLine(i + j);
+    }
+}
+
+**Zaman Karmaþýklýðý:** 
+**Benim cevabým:**    *O(n²)*   
+**Doðru cevap:**    * *
+**Sadeleþtirilmiþ Big O gösterimi:** *O(n²)* 

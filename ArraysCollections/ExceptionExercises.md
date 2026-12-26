@@ -116,3 +116,7 @@ if(numbers.Count!=0)
 {
 numbers.RemoveFirst();
 }
+
+Birinci hata: Liste boş olduğu için numbers.First değeri null olur. Dolayısıyla .Value üzerinden elemana erişmeye çalışmak NullReferenceException hatasına neden olur.
+
+İkinci hata: Liste boşken RemoveFirst() çağrılırsa InvalidOperationException oluşur.

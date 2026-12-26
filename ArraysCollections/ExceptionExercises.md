@@ -62,3 +62,57 @@ Console.WriteLine(students.Count);
 
 **Program çalışırken ne olur?** ArgumentException 
 **Aynı anahtarın ikinci kez eklenmesini nasıl engellersin?** ContainsKey() ile key değeri var mı kontrol edilir
+
+**Soru 4:**
+Stack<string> completedOrders = new Stack<string>();
+
+string order = "ORD-1001";
+
+completedOrders.Push(order);
+
+bool paymentSuccessful = false;
+
+if (!paymentSuccessful)
+{
+    Console.WriteLine("Sipariş oluşturulamadı.");
+}
+
+Console.WriteLine(completedOrders.Count);
+
+**Sipariş başarısız olmasına rağmen Stack içerisinde neden kayıt bulunuyor?** *Çünkü completedOrders.Push(order); satırı siparişin başarı durumuna göre çalışmyor.*
+**Stack'e ekleme hangi aşamada yapılmalı?** *if()'ten sonra yapılmalı*
+**Kodun düzeltilmiş halini yaz.**
+Stack<string> completedOrders = new Stack<string>();
+
+string order = "ORD-1001";
+
+
+bool paymentSuccessful = false;
+
+if (!paymentSuccessful)
+{
+    Console.WriteLine("Sipariş oluşturulamadı.");
+}
+else
+{
+    completedOrders.Push(order);
+}
+
+Console.WriteLine(completedOrders.Count);
+
+**Soru 5:**
+LinkedList<int> numbers = new LinkedList<int>();
+
+Console.WriteLine(numbers.First.Value);
+
+numbers.RemoveFirst();
+
+**Kodda gerçekleşebilecek hataları ayrı ayrı açıkla.** Atama yapılmamış, liste boş ama ekrana yazdırılmaya çalışılıyor ve yine liste boşken eleman çıkarıyor
+*Listenin boş olma durumunu kontrol ederek kodu yeniden yaz.**
+LinkedList<int> numbers = new LinkedList<int>();
+
+Console.WriteLine(numbers.First.Value);
+if(numbers.Count!=0)
+{
+numbers.RemoveFirst();
+}

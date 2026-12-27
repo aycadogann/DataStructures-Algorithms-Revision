@@ -12,5 +12,5 @@ Console.WriteLine(numbers.Peek());
 Console.WriteLine(numbers.Pop());
 Console.WriteLine(numbers.Count);
 
-**Benim cevabım** *numbers.Peek() = 40  numbers.Pop() = ?    numbers.Count = 3  Kuyruğun son hali: 10-20-40*
-**Doğru cevap** *numbers.Peek() = 40  numbers.Pop() = 40   numbers.Count = 2 Kuyruğun son hali: 10-20*
+**Benim cevabım** *numbers.Pop() = 30 numbers.Peek() = 40  numbers.Pop() = ?    numbers.Count = 3  Kuyruğun son hali: 10-20-40*
+**Doğru cevap** *numbers.Pop() = 30  numbers.Peek() = 40  numbers.Pop() = 40   numbers.Count = 2 Kuyruğun son hali: 10-20*

@@ -1,14 +1,16 @@
-**Soru 1:**
+ï»¿**Soru 1:**
 int n = 100;                    - 1
 
 Console.WriteLine(n);           - 1
 Console.WriteLine(n * 2);       - 1
 Console.WriteLine(n * 3);		- 1
 
-**Zaman Karmaşıklığı:** 
-**Benim cevabım:** 4 
-**Doğru cevap:** O(1) 
-**Açıklama:** *Çünkü kodda herhangi bir döngü ya da girdi boyutuna bağlı işlem bulunmuyor.*
+**Zaman KarmaÅŸÄ±klÄ±ÄŸÄ±:** 
+**Benim cevabÄ±m:** 4 
+**DoÄŸru cevap:** O(1)
+
+**AÃ§Ä±klama:** *Ã‡Ã¼nkÃ¼ kodda herhangi bir dÃ¶ngÃ¼ ya da girdi boyutuna baÄŸlÄ± iÅŸlem bulunmuyor.*
+
 
 **Soru 2:**
 for (int i = 0; i < n; i++)   - 1+n+1+n=2n+2
@@ -16,12 +18,13 @@ for (int i = 0; i < n; i++)   - 1+n+1+n=2n+2
     Console.WriteLine(i);     - n
 }
 
-**Zaman Karmaşıklığı:** 
-**Benim cevabım:** O(n)     Döngü kaç kez çalışır?  3n+2
-**Doğru cevap:** O(n)       Döngü kaç kez çalışır?  n
-**Açıklama:** *Döngü i = 0 değerinden başlar ve i < n koşulu sağlandığı sürece çalışır. 
-Bu nedenle döngü gövdesi n kez çalışır. Toplam işlem sayısı 3n + 2 şeklindedir. 
-Sabit katsayılar ve sabit terimler göz ardı edildiğinde zaman karmaşıklığı O(n) olur.*
+**Zaman KarmaÅŸÄ±klÄ±ÄŸÄ±:** 
+**Benim cevabÄ±m:** O(n)     DÃ¶ngÃ¼ kaÃ§ kez Ã§alÄ±ÅŸÄ±r?  3n+2
+**DoÄŸru cevap:** O(n)       DÃ¶ngÃ¼ kaÃ§ kez Ã§alÄ±ÅŸÄ±r?  n
+**AÃ§Ä±klama:** *DÃ¶ngÃ¼ i = 0 deÄŸerinden baÅŸlar ve i < n koÅŸulu saÄŸlandÄ±ÄŸÄ± sÃ¼rece Ã§alÄ±ÅŸÄ±r. 
+Bu nedenle dÃ¶ngÃ¼ gÃ¶vdesi n kez Ã§alÄ±ÅŸÄ±r. Toplam iÅŸlem sayÄ±sÄ± 3n + 2 ÅŸeklindedir. 
+Sabit katsayÄ±lar ve sabit terimler gÃ¶z ardÄ± edildiÄŸinde zaman karmaÅŸÄ±klÄ±ÄŸÄ± O(n) olur.*
+
 
 **Soru 3:**
 for (int i = 0; i < n; i++)
@@ -34,12 +37,13 @@ for (int j = 0; j < n; j++)
     Console.WriteLine(j);
 }
 
-**Zaman Karmaşıklığı:** 
-**Benim cevabım:** O(n)     
-**Doğru cevap:** O(n)  
-**Döngülerin çalışma sayısı:** *Birinci döngü: n kez. İkinci döngü: n kez.Toplam: n + n = 2n.*
-**Soru:** Bu kod neden O(n²) değildir?
-**Açıklama:** *Çünkü döngüler iç içe değil, ardışık olarak çalışmaktadır.*
+**Zaman KarmaÅŸÄ±klÄ±ÄŸÄ±:** 
+**Benim cevabÄ±m:** O(n)     
+**DoÄŸru cevap:** O(n)  
+**DÃ¶ngÃ¼lerin Ã§alÄ±ÅŸma sayÄ±sÄ±:** *Birinci dÃ¶ngÃ¼: n kez. Ä°kinci dÃ¶ngÃ¼: n kez.Toplam: n + n = 2n.*
+**Soru:** Bu kod neden O(nÂ²) deÄŸildir?
+**AÃ§Ä±klama:** *Ã‡Ã¼nkÃ¼ dÃ¶ngÃ¼ler iÃ§ iÃ§e deÄŸil, ardÄ±ÅŸÄ±k olarak Ã§alÄ±ÅŸmaktadÄ±r.*
+
 
 **Soru 4:**
 for (int i = 0; i < n; i++)  
@@ -50,12 +54,12 @@ for (int i = 0; i < n; i++)
     }
 }
 
-**Zaman Karmaşıklığı:** 
-**Benim cevabım:** O(n²)     
-**Doğru cevap:** O(n²)   
-**Döngülerin çalışma sayısı:** *Birinci döngü: n kez. İkinci döngü: n kez.Toplam: n x n = n²*
-**Soru:** n = 10 olduğunda ekrana kaç satır yazdırılır?   100 satır
-**Açıklama:** *Çünkü döngüler iç içe çalışmaktadır.*
+**Zaman KarmaÅŸÄ±klÄ±ÄŸÄ±:** 
+**Benim cevabÄ±m:** O(nÂ²)     
+**DoÄŸru cevap:** O(nÂ²)   
+**DÃ¶ngÃ¼lerin Ã§alÄ±ÅŸma sayÄ±sÄ±:** *Birinci dÃ¶ngÃ¼: n kez. Ä°kinci dÃ¶ngÃ¼: n kez.Toplam: n x n = nÂ²*
+**Soru:** n = 10 olduÄŸunda ekrana kaÃ§ satÄ±r yazdÄ±rÄ±lÄ±r?   100 satÄ±r
+**AÃ§Ä±klama:** *Ã‡Ã¼nkÃ¼ dÃ¶ngÃ¼ler iÃ§ iÃ§e Ã§alÄ±ÅŸmaktadÄ±r.*
 
 
 **Soru 5:**
@@ -64,13 +68,14 @@ for (int i = 1; i < n; i *= 2)
     Console.WriteLine(i);
 }
 
-**Zaman Karmaşıklığı:** 
-**Benim cevabım:**    -   
-**Doğru cevap:**  *O(logn)*  
-**Soru:** n = 32 olduğunda ekrana hangi değerler yazdırılır?   1 - 2 - 4 - 8 - 16
-**Açıklama:** *Döngüde i değişkeni her tekrarda 2 ile çarpılarak artırılır.
-Bu nedenle i değeri doğrusal olarak değil, katlanarak büyür. Döngünün çalışma sayısı logaritmik olarak artar. 
-Bu yüzden zaman karmaşıklığı O(log n) şeklindedir.*
+**Zaman KarmaÅŸÄ±klÄ±ÄŸÄ±:** 
+**Benim cevabÄ±m:**    -   
+**DoÄŸru cevap:**  *O(logn)*  
+**Soru:** n = 32 olduÄŸunda ekrana hangi deÄŸerler yazdÄ±rÄ±lÄ±r?   1 - 2 - 4 - 8 - 16
+**AÃ§Ä±klama:** *DÃ¶ngÃ¼de i deÄŸiÅŸkeni her tekrarda 2 ile Ã§arpÄ±larak artÄ±rÄ±lÄ±r.
+Bu nedenle i deÄŸeri doÄŸrusal olarak deÄŸil, katlanarak bÃ¼yÃ¼r. DÃ¶ngÃ¼nÃ¼n Ã§alÄ±ÅŸma sayÄ±sÄ± logaritmik olarak artar. 
+Bu yÃ¼zden zaman karmaÅŸÄ±klÄ±ÄŸÄ± O(log n) ÅŸeklindedir.*
+
 
 **Soru 6:**
 for (int i = 0; i < n; i++) 
@@ -81,16 +86,33 @@ for (int i = 0; i < n; i++)
     }
 }
 
-**Zaman Karmaşıklığı:** 
-**Benim cevabım:**    -   
-**Doğru cevap:**  *O(n²)*  
-**Döngülerin çalışma sayısı:** *Dış döngü:n  İç döngü:n-1  Toplam:n(n-1)/2*
-**Soru:** n = 5 olduğunda toplam kaç yazdırma işlemi gerçekleşir?   0+1+2+3+4=10
-**Açıklama:** *İç döngü, dış döngünün i değerine bağlı olarak çalışır. 
-Her tekrarda iç döngünün çalışma sayısı bir artar. Toplam işlem sayısı n(n-1)/2 olur. 
-Sabit katsayılar ve düşük dereceli terimler göz ardı edildiğinde zaman karmaşıklığı O(n²) şeklindedir.*
+**Zaman KarmaÅŸÄ±klÄ±ÄŸÄ±:** 
+**Benim cevabÄ±m:**    -   
+**DoÄŸru cevap:**  *O(nÂ²)*  
+**DÃ¶ngÃ¼lerin Ã§alÄ±ÅŸma sayÄ±sÄ±:** *DÄ±ÅŸ dÃ¶ngÃ¼:n  Ä°Ã§ dÃ¶ngÃ¼:n-1  Toplam:n(n-1)/2*
+**Soru:** n = 5 olduÄŸunda toplam kaÃ§ yazdÄ±rma iÅŸlemi gerÃ§ekleÅŸir?   0+1+2+3+4=10
+**AÃ§Ä±klama:** *Ä°Ã§ dÃ¶ngÃ¼, dÄ±ÅŸ dÃ¶ngÃ¼nÃ¼n i deÄŸerine baÄŸlÄ± olarak Ã§alÄ±ÅŸÄ±r. 
+Her tekrarda iÃ§ dÃ¶ngÃ¼nÃ¼n Ã§alÄ±ÅŸma sayÄ±sÄ± bir artar. Toplam iÅŸlem sayÄ±sÄ± n(n-1)/2 olur. 
+Sabit katsayÄ±lar ve dÃ¼ÅŸÃ¼k dereceli terimler gÃ¶z ardÄ± edildiÄŸinde zaman karmaÅŸÄ±klÄ±ÄŸÄ± O(nÂ²) ÅŸeklindedir.*
+
 
 **Soru 7:**
+for (int i = 0; i < n; i++)
+{
+    for (int j = 1; j < n; j *= 2)
+    {
+        Console.WriteLine(i + j);
+    }
+}
+
+**Zaman KarmaÅŸÄ±klÄ±ÄŸÄ±:** 
+**Benim cevabÄ±m:**    *O(nÂ²)*   
+**DoÄŸru cevap:**    *O(n log n)*
+**AÃ§Ä±klama:**  DÄ±ÅŸ dÃ¶ngÃ¼ n kez calÄ±ÅŸÄ±yor ama iÃ§ dÃ¶ngÃ¼ logâ‚‚(n) Ã§alÄ±ÅŸÄ±yor. DÃ¶ngÃ¼ler iÃ§ iÃ§e olduÄŸu iÃ§in Ã§arpÄ±yoruz, 
+sonuÃ§ olarak O(n log n) kez Ã§alÄ±ÅŸmÄ±ÅŸ olur.
+
+
+**Soru 8:**
 int[] numbers = new int[n];   
 
 for (int i = 0; i < n; i++)    
@@ -98,12 +120,13 @@ for (int i = 0; i < n; i++)
     numbers[i] = i * 2;    
 }
 
-**Zaman Karmaşıklığı:** 
-**Benim cevabım:**    *O(n²)*   
-**Doğru cevap:**    *O(n)*
-**Ek alan karmaşıklığı:** *O(n)* 
+**Zaman KarmaÅŸÄ±klÄ±ÄŸÄ±:** 
+**Benim cevabÄ±m:**    *O(nÂ²)*   
+**DoÄŸru cevap:**    *O(n)*
+**Ek alan karmaÅŸÄ±klÄ±ÄŸÄ±:** *O(n)* 
 
-**Soru 8:**
+
+**Soru 9:**
 int total = 0;
 
 for (int i = 0; i < numbers.Length; i++)
@@ -113,12 +136,13 @@ for (int i = 0; i < numbers.Length; i++)
 
 Console.WriteLine(total);
 
-**Zaman Karmaşıklığı:** 
-**Benim cevabım:**    *O(n)*   
-**Doğru cevap:**    *O(n)*
-**Mevcut dizi hariç ek alan karmaşıklığı:** *O(1)* 
+**Zaman KarmaÅŸÄ±klÄ±ÄŸÄ±:** 
+**Benim cevabÄ±m:**    *O(n)*   
+**DoÄŸru cevap:**    *O(n)*
+**Mevcut dizi hariÃ§ ek alan karmaÅŸÄ±klÄ±ÄŸÄ±:** *O(1)* 
 
-**Soru 9:**
+
+**Soru 10:**
 for (int i = 0; i < n; i++)
 {
     Console.WriteLine(i);
@@ -132,7 +156,7 @@ for (int i = 0; i < n; i++)
     }
 }
 
-**Zaman Karmaşıklığı:** 
-**Benim cevabım:**    *O(n²)*   
-**Doğru cevap:**    * *
-**Sadeleştirilmiş Big O gösterimi:** *O(n²)* 
+**Zaman KarmaÅŸÄ±klÄ±ÄŸÄ±:** 
+**Benim cevabÄ±m:**    *O(nÂ²)*   
+**DoÄŸru cevap:**    * *
+**SadeleÅŸtirilmiÅŸ Big O gÃ¶sterimi:** *O(nÂ²)* 

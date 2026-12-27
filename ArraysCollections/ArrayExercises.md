@@ -10,4 +10,4 @@ foreach (int number in numbers)
 
 **Ekran Çıktısı:**  
 **Benim cevabım** *[ 10 , 10 , 20 , 10 , 50 ]*
-**Benim cevabım** *[ 10 , 40 , 20 , 10 , 50 ]*
+**Doğru cevap** *[ 10 , 40 , 20 , 10 , 50 ]*

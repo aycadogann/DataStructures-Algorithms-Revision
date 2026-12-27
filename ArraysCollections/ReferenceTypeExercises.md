@@ -14,5 +14,6 @@ foreach (int number in first)
 }
 
 
-**Benim cevabım** * 100 , 20, 30, 40*
+**Benim cevabım** * 100 , 20, 30, 40   second, first listesinin referansını tutuyor. 
+Bu yüzden second üzerinde yapılan değişiklikler first koleksiyonunu etkiliyor*
 **Doğru cevap** * 100 20 30 40*

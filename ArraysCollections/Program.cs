@@ -21,5 +21,5 @@
 //LinkedListExercises linkedList=new LinkedListExercises();
 //linkedList.LinkedListExample();
 
-LinkedListNodeExercises linkedListNode=new LinkedListNodeExercises();
-linkedListNode.LinkedListNodeExample();
+//LinkedListNodeExercises linkedListNode=new LinkedListNodeExercises();
+//linkedListNode.LinkedListNodeExample();

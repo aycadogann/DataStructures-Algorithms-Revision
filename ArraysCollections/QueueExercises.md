@@ -11,5 +11,5 @@ customers.Enqueue("Mert");
 Console.WriteLine(customers.Peek());
 Console.WriteLine(customers.Count);
 
-**Benim cevabım** *customers.Peek() = Deniz  customers.Count = 3 Kuyruğun son hali: 1.Deniz-2.Ece-3.Mert*
-**Doğru cevap** *customers.Peek() = Deniz  customers.Count = 3 Kuyruğun son hali: Deniz-Ece-Mert*
+**Benim cevabım** *customers.Dequeue() = Ayca  customers.Peek() = Deniz  customers.Count = 3 Kuyruğun son hali: 1.Deniz-2.Ece-3.Mert*
+**Doğru cevap** *customers.Dequeue() = Ayca  customers.Peek() = Deniz  customers.Count = 3 Kuyruğun son hali: Deniz-Ece-Mert*

@@ -18,5 +18,5 @@ foreach (int number in numbers)
 }
 
 
-**Benim cevabım** * 10 15 20 25 30*
-**Doğru cevap** * 10 15 20 25 30*
+**Benim cevabım** * 10 15 20 25 30  Find() işleminin zaman karmaıklığı O(n)*
+**Doğru cevap** * 10 15 20 25 30 Find: O(n)*
